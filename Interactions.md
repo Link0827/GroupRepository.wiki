@@ -1,1 +1,1 @@
-I will fill this out later
+The interactions will work by a random number between 1 and 3 will be generated and each of those corresponds with a different interactions. an interaction will occur after the player takes their turn. interaction 1 will be a battle between the player and monsters or bandits (these will be chosen at random)
