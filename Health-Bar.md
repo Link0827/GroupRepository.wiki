@@ -1,1 +1,0 @@
-the health bar will start at the default of 25. 
