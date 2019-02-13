@@ -1,4 +1,4 @@
-scrap what we have and do a more simpler choose your path game instead of a RPG. 
+scrap what we have and do a more simpler choose your path game instead of a RPG. - Dustin
 
 
 please put your response there ▼▼▼▼
